@@ -63,6 +63,7 @@ services:
       # - dspace__P__dir=/dspace
     volumes:
       - assetstore:/dspace/assetstore
+      - ./dspace-backend/local.cfg:/dspace/config/local.cfg:ro
       # - ./dspace-logs:/dspace/log
     networks:
       - dspacenet
